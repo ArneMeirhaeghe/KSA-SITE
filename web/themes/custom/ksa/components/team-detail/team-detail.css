@@ -21,6 +21,8 @@
 .team-detail__meta + .team-detail__meta { margin-inline-start: 12px; }
 .team-detail__meta + .team-detail__meta::before { content: ''; flex: none; width: 4px; height: 4px; border-radius: 50%; background: var(--color-border); }
 .team-detail__text { max-width: 711px; margin: var(--card-body-gap-team) 0 24px; color: var(--color-text-muted); font-size: var(--font-size-body); line-height: var(--line-height-body); }
+.team-detail__booklet { margin-bottom: 24px; }
+.team-detail__booklet a { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-text); font-weight: 500; text-decoration-color: var(--color-brand); text-decoration-thickness: 2px; text-underline-offset: .2em; }
 .team-detail__text p { margin: 0; }
 .team-detail__text p + p { margin-top: var(--card-body-gap-team); }
 /* Light Grey line (2 px) 53 px under the leaders, contact 61 px under the line. */

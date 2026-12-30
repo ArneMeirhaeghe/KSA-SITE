@@ -1,0 +1,14 @@
+{# Link to the current booklet of the team, under the description.
+   The label formatter is rendered only for its access check and cache tags;
+   the link itself goes straight to the PDF, as on the download card. #}
+{% set booklet = content|render %}
+{% set file = content[0]['#items'].entity.field_media_document.entity %}
+{% if booklet|trim and file %}
+  <div{{ attributes.addClass('team-detail__booklet') }}>
+    {{ title_prefix }}{{ title_suffix }}
+    <a href="{{ file_url(file.uri.value) }}" target="_blank" rel="noopener">{{ 'Bekijk het rondeboekje (PDF)'|t }}<span class="visually-hidden">, {{ 'opent in een nieuw tabblad'|t }}</span></a>
+  </div>
+{% elseif in_preview %}
+  {# Layout Builder shows sample data without a PDF: keep the block selectable. #}
+  <div{{ attributes }}>{{ title_prefix }}{{ title_suffix }}{{ 'Rondeboekje'|t }}</div>
+{% endif %}

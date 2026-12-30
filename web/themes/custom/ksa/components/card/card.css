@@ -57,7 +57,7 @@
 .card__badge:focus-visible { outline-offset: 2px; }
 /* Tooltip: shown on hover and keyboard focus; the text is also the accessible name.
    Anchored to the card and bounded by its width on small screens. */
-.card__tooltip { position: absolute; top: calc(100% + 10px); left: 0; z-index: 2; width: 100%; max-width: 14rem; padding: 10px; border-radius: 8px; background: var(--color-surface); box-shadow: 0 2px 12px rgb(30 30 30 / 18%); color: var(--color-text); font-size: var(--font-size-small); line-height: var(--line-height-auto); opacity: 0; visibility: hidden; transition: opacity .15s, visibility .15s; }
+.card__tooltip { position: absolute; top: calc(100% + 10px); left: 0; z-index: 2; width: 100%; max-width: 14rem; padding: 10px; border-radius: 8px; background: var(--color-surface); box-shadow: 0 2px 12px rgb(30 30 30 / 18%); color: var(--color-text); font-size: var(--font-size-small); line-height: var(--line-height-auto); white-space: normal; opacity: 0; visibility: hidden; transition: opacity .15s, visibility .15s; }
 .card__tooltip::before { content: ''; position: absolute; bottom: 100%; right: 10px; border: 6px solid transparent; border-bottom-color: var(--color-surface); }
 .card__badge:hover .card__tooltip,
 .card__badge:focus-visible .card__tooltip { opacity: 1; visibility: visible; }

@@ -16,6 +16,9 @@ ksa_newsletter.overview:
     _permission: 'administer newsletter articles+view newsletter articles'
   options:
     _admin_route: TRUE
+# Core builds the entity collection link and the delete form's cancel link from this name.
+entity.newsletter_article.collection:
+  alias: ksa_newsletter.overview
 ksa_newsletter.settings:
   path: '/admin/content/nieuwsbrief/instuurlink'
   defaults:
