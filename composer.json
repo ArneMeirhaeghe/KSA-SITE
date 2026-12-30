@@ -36,6 +36,7 @@
         "drupal/single_content_sync": "^1.4",
         "drupal/view_unpublished": "^1.4",
         "drush/drush": "^13.8",
+        "masterminds/html5": "2.15.1 as 2.12.0",
         "sabre/vobject": "^4.5"
     },
     "conflict": {
