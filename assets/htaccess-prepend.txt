@@ -1,0 +1,20 @@
+# KSA: one canonical address, https://ksadeinze.be (301).
+# Only matches the live domain, so local and test addresses are not affected.
+# Managed in assets/htaccess-prepend.txt, Composer adds it to web/.htaccess.
+<IfModule mod_rewrite.c>
+  RewriteEngine on
+
+  # Leave certificate validation requests alone.
+  RewriteCond %{THE_REQUEST} !\s/\.well-known/acme-challenge/
+  RewriteCond %{HTTP_HOST} ^www\.ksadeinze\.be(:\d+)?$ [NC]
+  RewriteRule ^ https://ksadeinze.be%{REQUEST_URI} [L,R=301]
+
+  # HTTPS can be reported by Apache itself, the environment or a proxy.
+  RewriteCond %{THE_REQUEST} !\s/\.well-known/acme-challenge/
+  RewriteCond %{HTTP_HOST} ^ksadeinze\.be(:\d+)?$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{ENV:HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://ksadeinze.be%{REQUEST_URI} [L,R=301]
+</IfModule>
+

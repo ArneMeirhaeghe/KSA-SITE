@@ -64,6 +64,9 @@
                 "web-root": "web/"
             },
             "file-mapping": {
+                "[web-root]/.htaccess": {
+                    "prepend": "assets/htaccess-prepend.txt"
+                },
                 "[web-root]/robots.txt": {
                     "append": "assets/robots-additions.txt"
                 },
